@@ -10,6 +10,10 @@
 
 VPS World：[https://vpsworld.org/](https://vpsworld.org/)
 
+### 热门机场监测
+
+机场监测：[https://jichang.watch](https://jichang.watch/)
+
 ---
 
 [宇宙云机场](https://01.yuzhoucloud.cc/#/register?code=mmhdHERU)是一家主打高速直连与 IPLC 专线的网络加速服务商，重点提供稳定、低延迟和不限速的连接体验。节点覆盖香港、日本、新加坡、美国等热门地区，全球节点数量超过 60 个，可满足日常网页浏览、视频播放、AI 工具访问和跨境办公等需求。
