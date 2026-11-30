@@ -30,7 +30,7 @@ VPS World：[https://vpsworld.org/](https://vpsworld.org/)
 
 ## 🌐 官方网站
 
-[https://01.yuzhoucloud.cc/](https://01.yuzhoucloud.cc/#/register?code=mmhdHERU)
+[官网](https://01.yuzhoucloud.cc/#/register?code=mmhdHERU)
 
 ## 🌍 节点地域
 
@@ -75,4 +75,4 @@ VPS World：[https://vpsworld.org/](https://vpsworld.org/)
 
 套餐从折合 8 元/月的 60GB 年付小包，到每月 1000 GB 的旗舰套餐均有覆盖，适合轻度用户、流媒体用户、多设备家庭及大流量用户根据需求选择。
 
-👉 官方网站：[https://01.yuzhoucloud.cc/](https://01.yuzhoucloud.cc/#/register?code=mmhdHERU)
+👉 官方网站：[官网](https://01.yuzhoucloud.cc/#/register?code=mmhdHERU)
